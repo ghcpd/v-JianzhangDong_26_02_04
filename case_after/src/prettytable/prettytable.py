@@ -118,6 +118,7 @@ def from_csv(fp, field_names=None, **kwargs):
     
     if hasattr(fp, 'read'):
         reader = csv.reader(fp)
+        rows = list(reader)
     else:
         with open(fp, 'r') as f:
             reader = csv.reader(f)
