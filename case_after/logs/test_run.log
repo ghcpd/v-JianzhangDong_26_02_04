@@ -1,0 +1,2 @@
+PASS: workflow updated correctly. python-version contains '3.10' and does not contain '3.10-dev'.
+Found python-version items: ['pypy3', '3.6', '3.7', '3.8', '3.9', '3.10']
