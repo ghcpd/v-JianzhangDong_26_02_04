@@ -1,0 +1,42 @@
+================================================================================
+VERIFICATION TEST RESULTS
+================================================================================
+
+Test 1: case_after directory exists
+Status: [PASS]
+Details: Directory found at D:\projects\v-JianzhangDong_26_02_04\Claude-haiku-4.5\v-JianzhangDong_26_02_04\case_after
+--------------------------------------------------------------------------------
+Test 2: test.yml exists in case_after/.github/workflows/
+Status: [PASS]
+Details: File found at case_after\.github\workflows\test.yml
+--------------------------------------------------------------------------------
+Test 3: YAML syntax is valid in case_after
+Status: [PASS]
+Details: YAML parsed successfully
+--------------------------------------------------------------------------------
+Test 4: python-version array found in case_after
+Status: [PASS]
+Details: Found versions: ['pypy3', '3.6', '3.7', '3.8', '3.9', '3.10']
+--------------------------------------------------------------------------------
+Test 5: 3.10-dev is NOT present in case_after
+Status: [PASS]
+Details: 3.10-dev found: False
+--------------------------------------------------------------------------------
+Test 6: 3.10 (stable) IS present in case_after
+Status: [PASS]
+Details: 3.10 found: True
+--------------------------------------------------------------------------------
+Test 7: 3.10 is quoted in YAML
+Status: [PASS]
+Details: Quoted version found in YAML content: True
+--------------------------------------------------------------------------------
+Test 8: python-version array matches expected (only 3.10-dev → 3.10)
+Status: [PASS]
+Details: Before: ['pypy3', '3.6', '3.7', '3.8', '3.9', '3.10-dev']
+Expected after: ['pypy3', '3.6', '3.7', '3.8', '3.9', '3.10']
+Actual after: ['pypy3', '3.6', '3.7', '3.8', '3.9', '3.10']
+--------------------------------------------------------------------------------
+
+================================================================================
+OVERALL RESULT: PASS
+================================================================================
