@@ -1,0 +1,3 @@
+Auto-test verification for issue: switch 3.10-dev -> 3.10
+Result: PASS
+All checks passed. The workflow python-version list contains: 3.10, 3.6, 3.7, 3.8, 3.9, pypy3
